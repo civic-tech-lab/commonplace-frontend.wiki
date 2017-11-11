@@ -1,5 +1,3 @@
-# React Storybook
-
 This project uses [React Storybook](https://storybook.js.org/) for development.  React Storybook provides a sandbox environment for building and testing components independently.  It also serves as a useful inventory of existing components.
 
 ## Running Storybook
